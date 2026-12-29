@@ -1,1 +1,1 @@
-{"base": 1, "name": "0.1.1", "packs": [{"file": "c2", "sha": "42b1a0fec8c6fc9431b98674c3283f4440d1f39cf233d2b21017b0ac54180d92", "size": 666246016, "parts": 16, "core": true}]}
+{"base": 1, "name": "0.1.2", "packs": [{"file": "c2", "sha": "42b1a0fec8c6fc9431b98674c3283f4440d1f39cf233d2b21017b0ac54180d92", "size": 666246016, "parts": 16, "core": true}, {"file": "c3", "sha": "3e468cd8d08a49ad4aed57687f530805545b8722528575d05a9f4b3fd713923c", "size": 684272, "parts": 1, "core": false}]}
