@@ -1,1 +1,1 @@
-{"base": 1, "name": "0.1", "packs": [{"file": "c1", "sha": "0f5a67685c754e2be35b2577b777f1e5c26cd57d9c121e1b810cc87352ffaea9", "size": 107565024, "parts": 6, "core": true}]}
+{"base": 1, "name": "0.1.1", "packs": [{"file": "c2", "sha": "42b1a0fec8c6fc9431b98674c3283f4440d1f39cf233d2b21017b0ac54180d92", "size": 666246016, "parts": 16, "core": true}]}
